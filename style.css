@@ -1,0 +1,8 @@
+:root{--bg:#F2E9D6;--ink:#1D2422;--teal:#128580;--or:#E8622C;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,"Avenir Next","Segoe UI",Roboto,sans-serif}
+header{padding:28px 24px;border-bottom:1px solid #e2d5b8}nav{max-width:760px;margin:auto;display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav .logo{font-weight:800;font-size:20px;margin-right:auto;color:var(--ink);text-decoration:none}nav .logo span{color:var(--or)}
+nav a{color:var(--teal);text-decoration:none;font-weight:600}main{max-width:760px;margin:auto;padding:40px 24px 80px}
+h1{font-size:38px;line-height:1.15;margin:0 0 8px}h2{margin-top:36px;font-size:22px}.muted{color:#7c705a;font-size:15px}
+.card{background:var(--card);border-radius:18px;padding:22px 26px;box-shadow:0 10px 30px rgba(60,45,20,.08);margin:22px 0}
+.id{border-left:4px solid var(--or);padding-left:16px}footer{text-align:center;color:#7c705a;font-size:14px;padding:30px}
